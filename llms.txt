@@ -1,0 +1,9 @@
+# /A.R Dental Hospital/
+
+Canonical Origin: https://haseeb-demo.github.io/a-r-dental-hospital
+
+## LLM Resources
+
+- [Full Content](https://haseeb-demo.github.io/a-r-dental-hospital/llms-full.txt): Complete page content in markdown format.
+- [sitemap.xml](https://haseeb-demo.github.io/a-r-dental-hospital/sitemap.xml): XML sitemap for search engines and crawlers.
+- [robots.txt](https://haseeb-demo.github.io/a-r-dental-hospital/robots.txt): Crawler rules and permissions.
